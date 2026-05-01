@@ -1,0 +1,11 @@
+{
+  "name": "hello-ai",
+  "version": "0.1.0",
+  "description": "Minimal Hello AI starter project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
